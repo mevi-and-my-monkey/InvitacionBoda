@@ -18,10 +18,10 @@ export const ITINERARY = [
 export const PADRINOS = [
   ['Anillos', 'Griselda Torres'],
   ['Lazos', 'Guadalupe Méndez', 'Víctor Romero'],
-  ['Arras', 'Ernesto Villafuerte', 'Evelia'],
+  ['Arras', 'Ernesto Villafuerte', 'Evelia Zarate'],
   ['Biblia', 'Manuela Torres', 'Eustaquio Hernández'],
   ['Ramo', 'Diana Mejía'],
-  ['Medallas', 'Patricia García', 'Victor Hurtado'],
+  ['Medallas', 'Patricia García'],
 ];
 
 export const VENUES = {

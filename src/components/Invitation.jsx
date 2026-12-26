@@ -124,6 +124,7 @@ function Familia4() {
 export default function Invitation({ guestName, tickets }) {
   const audioRef = useRef(null);
   const [playing, setPlaying] = useState(false);
+  const pausedByVisibilityRef = useRef(false);
 
   useEffect(() => {
     const audio = audioRef.current;
@@ -136,9 +137,31 @@ export default function Invitation({ guestName, tickets }) {
     }
   }, []);
 
+  // Si el usuario sale de la pestaña/app, pausar la música; al volver, reanudarla
+  // (solo si se había pausado por esto y no porque el usuario la detuvo a mano).
+  useEffect(() => {
+    const handleVisibility = () => {
+      const audio = audioRef.current;
+      if (!audio) return;
+      if (document.hidden) {
+        if (!audio.paused) {
+          pausedByVisibilityRef.current = true;
+          audio.pause();
+          setPlaying(false);
+        }
+      } else if (pausedByVisibilityRef.current) {
+        pausedByVisibilityRef.current = false;
+        audio.play().then(() => setPlaying(true)).catch(() => {});
+      }
+    };
+    document.addEventListener('visibilitychange', handleVisibility);
+    return () => document.removeEventListener('visibilitychange', handleVisibility);
+  }, []);
+
   const toggleMusic = () => {
     const audio = audioRef.current;
     if (!audio) return;
+    pausedByVisibilityRef.current = false;
     if (playing) { audio.pause(); setPlaying(false); }
     else { audio.play(); setPlaying(true); }
   };

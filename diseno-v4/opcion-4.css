@@ -1,0 +1,123 @@
+/* ---------- Opción 4 · Versión de trabajo ---------- */
+.p4{background:#00123f;color:var(--navy);text-align:center}
+.p4-fondo{position:absolute;inset:0;width:100%;height:100%;opacity:.26}
+.p4>section,.p4>div{position:relative}
+.p4 h2{font:400 52px/1.05 var(--script);margin-bottom:22px;text-wrap:balance}
+.p4-hero{position:relative;height:880px;overflow:hidden}
+.p4-hero .ramo{position:absolute;width:0;height:0;z-index:2}
+.p4-hero .ramo>*{position:absolute;transform:rotate(var(--r))}
+.p4-punta{position:absolute;left:0;right:0;bottom:-1px;width:100%}
+.p4-azul{color:#fff;padding:60px 28px}
+.p4-azul h2{color:#f7c6cf;margin:0}
+.p4-invita{padding-top:70px}
+.p4-sello{width:128px;position:absolute;left:50%;margin-left:-64px;top:-92px;filter:drop-shadow(0 7px 7px rgba(0,5,25,.6))}
+.p4-sello.fin{position:static;margin:44px auto 14px}
+.p4-invita .g{font:400 60px/1.1 var(--script);color:#f7c6cf;margin:4px 0 12px}
+.p4-invita .p{font:400 22px/1.3 var(--display);margin-bottom:24px}
+.p4-invita .frase{font:italic 400 24px/1.4 var(--display);margin-top:60px;text-wrap:balance}
+.p4-hoja{margin:0 20px 40px;padding:56px 30px 50px;background:url(assets/v3/papel.png),#fffafb;background-blend-mode:soft-light;box-shadow:0 16px 34px rgba(0,5,25,.5)}
+.p4-hoja::before{content:"";position:absolute;inset:10px;border:1.5px solid #d58aa0;pointer-events:none}
+.p4-hoja>*{position:relative}
+.p4-hoja .b{display:flex;gap:10px;justify-content:center;margin-top:24px}
+.p4-hoja .b .p3-btn{padding:0 18px}
+.p4-cal .mes{display:grid;grid-template-columns:repeat(7,1fr);row-gap:4px;font-size:17px;margin-bottom:26px}
+.p4-cal .mes>*{height:40px;display:grid;place-items:center}
+.p4-cal .mes b{color:var(--bugambilia)}
+.p4-cal .hoy{color:#fff;font-weight:700;position:relative;isolation:isolate}
+.p4-cal .hoy::before{content:"";position:absolute;z-index:-1;left:50%;top:50%;width:50px;height:50px;margin:-25px;border-radius:47% 53% 50% 50%/52% 48% 52% 48%;background:radial-gradient(circle at 35% 30%,#cf4d7c,#a32a58 55%,#741439);box-shadow:0 3px 5px rgba(60,5,30,.4)}
+.p4-cal .falta{font:400 28px/1.1 var(--display)}
+.p4-cal .falta strong{font:400 62px/1 var(--display);color:var(--bugambilia);margin:0 4px}
+.p4 .r{font:400 34px/1.1 var(--script);color:var(--bugambilia)}
+.p4 .nn{font:400 25px/1.35 var(--display)}
+.p4-padres{border-radius:180px 180px 0 0;padding-top:96px}
+.p4-padres::before{border-radius:170px 170px 0 0}
+.p4-padres .nn+.r{margin-top:26px}
+.p4-padres>img{position:absolute;width:100px}
+.p4-padres .f1{left:-18px;bottom:-26px}.p4-padres .f2{right:-16px;bottom:-30px;width:84px;transform:rotate(40deg)}
+.p4-padrinos .vela{background:var(--navy);color:#fff;margin:0 -10px 28px;padding:28px 10px}
+.p4-padrinos .vela .r{font-size:46px;color:#f7c6cf}
+.p4-padrinos .seis{display:grid;grid-template-columns:1fr 1fr;gap:26px 8px;align-items:start}
+.p4-padrinos .seis p:not(.r){font-size:17px;line-height:1.4}
+.p4-lugar.a{transform:rotate(-1.200deg)}.p4-lugar.b{transform:rotate(1.200deg);margin-top:-6px}
+.p4-lugar.b{display:block;gap:0}
+.p4-lugar .dib{background:var(--cielo);margin:-34px -8px 22px;padding:20px 0}
+.p4-lugar.b .dib{background:#f7c6cf}
+.p4-lugar .dib svg{width:200px;margin:0 auto}
+.p4-lugar .t{font:400 48px/1 var(--display)}
+.p4-lugar h3{font:400 24px/1.2 var(--display);margin:10px 0}
+.p4-itin ol{list-style:none;position:relative;text-align:left;margin-top:40px}
+.p4-itin ol::before{content:"";position:absolute;left:104px;top:10px;bottom:40px;width:1.5px;background:#f2aebd}
+.p4-itin li{display:grid;grid-template-columns:86px 1fr;gap:38px;padding-bottom:34px;position:relative}
+.p4-itin li::before{content:"";position:absolute;left:97px;top:6px;width:15px;height:15px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e58aa8,#a32a58 60%)}
+.p4-itin time{text-align:right;font-weight:700;color:#f7c6cf;font-size:18px}
+.p4-itin h3{font:400 26px/1.1 var(--display)}
+.p4-itin p{font-size:16px}
+.p4 .iv-familia{margin-bottom:40px}
+.p4-vestir img{height:250px;margin:24px auto}
+.p4-regalos{background-color:#f7c6cf}
+.p4-regalos::before{border-color:#a32a58}
+.p4-regalos a{display:flex;justify-content:space-between;align-items:center;min-height:72px;margin-top:14px;padding:0 18px;background:#fffafb;text-decoration:none}
+.p4-regalos a b{font:400 25px/1 var(--display)}
+.p4-regalos a:hover{background:#fff;box-shadow:inset 0 0 0 2px var(--navy)}
+.p4-ninos{display:flex;align-items:center;gap:14px;text-align:left;padding:40px 26px}
+.p4-ninos img{width:104px}
+.p4-ninos h3{font:400 25px/1.1 var(--display);margin-bottom:6px}
+.p4 .iv-rsvp{background:none}
+.p4 .iv-rsvp h2{color:#f7c6cf;font:400 72px/1 var(--script);margin:0}
+.p4 .iv-form{border-radius:0}
+.p4-contacto a{display:grid;grid-template-columns:1fr auto;gap:0 12px;align-items:center;text-align:left;padding:18px 0;border-bottom:1px solid #48609c;text-decoration:none}
+.p4-contacto h2{margin-bottom:16px}
+.p4-contacto a b{font:400 26px/1.2 var(--display)}
+.p4-contacto a em{font-style:normal;font-weight:700;color:#f7c6cf;grid-row:1/3;grid-column:2}
+
+
+/* Títulos de padres y padrinos en dos tiempos */
+.p4-hoja h2 small{display:block;font:400 25px/1.2 var(--display);color:var(--bugambilia);margin-bottom:8px}
+.p4-padres h2,.p4-padrinos h2{font-size:50px}
+.p4-padres h2{margin-inline:-14px}
+
+/* Itinerario de la tarde a la madrugada */
+.p4-dia{text-align:left;margin-top:100px;padding-top:24px}
+.p4-dia .pico{position:absolute;left:0;top:-99px;width:100%}
+.p4-dia h2{text-align:center;margin:0;color:var(--navy)}
+.p4-lugar .dib svg{width:250px}
+.p4-lugar.b .dib{background:#dcecef;padding-bottom:0;overflow:hidden}
+.p4-lugar.b .dib svg{width:100%}
+
+.p4-hoja>p{text-wrap:balance}
+
+/* Donde hay amor, hay familia */
+.p4-familia{padding:40px 20px 30px;margin-bottom:34px}
+.p4-familia .marco{position:relative;height:590px;border-radius:180px 180px 0 0;background:linear-gradient(#bcd8e2,#f3f8f6 400px);box-shadow:0 16px 34px rgba(0,5,25,.5)}
+.p4-familia .marco::before{content:"";position:absolute;inset:10px;border:2px solid #c9a25e;border-radius:170px 170px 0 0;z-index:1}
+.p4-familia .marco::after{content:"";position:absolute;inset:16px;border:1px solid #c9a25e;border-radius:164px 164px 0 0;z-index:1}
+.p4-familia .f{position:absolute;z-index:2}
+.p4-familia .a{width:96px;left:-14px;top:44px}
+.p4-familia .b{width:74px;left:62px;top:4px;transform:rotate(30deg)}
+.p4-familia .c{width:54px;left:-14px;top:132px;transform:rotate(-30deg)}
+.p4-familia .d{width:92px;right:-8px;top:66px;transform:rotate(70deg)}
+.p4-familia .e{width:68px;right:60px;top:8px;transform:rotate(-20deg)}
+.p4-familia .lema{position:relative;z-index:2;padding-top:76px;display:flex;flex-direction:column;align-items:center}
+.p4-familia .lema span{font:400 27px/1 var(--display)}
+.p4-familia .lema b{font:400 96px/1 var(--script);color:var(--bugambilia);padding-right:8px}
+.p4-familia .lema .hay{display:flex;align-items:center;gap:10px;margin-top:8px}
+.p4-familia .lema .hay i{font-style:normal}
+.p4-familia .lema .hay svg:last-child{transform:scaleX(-1)}
+.p4-familia .lema .dos{font-size:92px;margin-top:6px;color:var(--navy)}
+.p4-familia .pasto{position:absolute;z-index:2;left:0;bottom:0;width:100%;height:150px}
+.p4-familia .todos{position:absolute;left:0;right:0;bottom:0;height:250px;z-index:3}
+.p4-familia .todos>*{position:absolute;filter:drop-shadow(0 5px 4px rgba(20,40,10,.35))}
+.p4-familia .ramon{width:150px;left:24px;bottom:62px}
+.p4-familia .perro{width:92px;left:166px;bottom:56px}
+.p4-familia .perra{width:92px;left:254px;bottom:72px}
+.p4-familia .cuyo{width:88px;left:120px;bottom:12px}
+.p4-familia .pecera{left:262px;bottom:8px;width:92px;height:80px;border-radius:46% 46% 44% 44%/40% 40% 60% 60%;background:linear-gradient(rgba(255,255,255,.75) 20%,rgba(127,196,220,.85) 21%,rgba(127,196,220,.8));border:2.5px solid #fff;display:grid;place-items:center}
+.p4-familia .pecera img{width:64px;margin-top:12px}
+
+/* El blanco, solo para la novia */
+.p4-vestir .blanco{margin:30px -12px 0;padding:26px 16px 30px;background:var(--bugambilia);color:#fff}
+.p4-vestir .blanco svg{width:176px;margin:0 auto 10px;filter:drop-shadow(0 0 18px rgba(255,235,240,.55))}
+.p4-vestir .solo{font:400 31px/1.15 var(--display);text-wrap:balance;margin-bottom:16px}
+.p4-vestir .solo em{display:block;font:400 76px/1 var(--script);color:#ffdce4}
+.p4-vestir .tonos{display:flex;justify-content:center;gap:10px;margin-top:16px}
+.p4-vestir .tonos i{width:30px;height:30px;border-radius:50%;border:2px solid #fff}

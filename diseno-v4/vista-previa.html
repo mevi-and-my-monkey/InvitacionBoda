@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Diseño opción 4 · vista previa</title>
+<link href="https://fonts.googleapis.com/css2?family=Elsie&family=Karla:wght@400;700&family=Pinyon+Script&display=swap" rel="stylesheet" />
+<link href="propuesta.css" rel="stylesheet" />
+<link href="sobres.css" rel="stylesheet" />
+<link href="opcion-4.css" rel="stylesheet" />
+<style>
+  body{margin:0;background:#e9e3dc;font-family:Karla,sans-serif;display:flex;gap:40px;justify-content:center;align-items:flex-start;padding:40px 20px;flex-wrap:wrap}
+  .marco{width:400px}.marco h1{font:700 14px/1 Karla,sans-serif;color:#555;margin:0 0 10px}
+  .tel{position:relative;width:400px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.2)}
+</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" crossorigin></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" crossorigin></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" crossorigin></script>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel" src="shared.jsx"></script>
+<script type="text/babel" src="sobres.jsx"></script>
+<script type="text/babel" src="propuesta.jsx"></script>
+<script type="text/babel" src="opcion-4.jsx"></script>
+<script type="text/babel">
+function Vista() {
+  return (
+    <React.Fragment>
+      <div className="marco"><h1>Sobre de entrada (tócalo)</h1><div className="tel" style={{ height: 850 }}><SobreDespliega /></div></div>
+      <div className="marco"><h1>Invitación · opción 4</h1><div className="tel"><Invitacion4 /></div></div>
+    </React.Fragment>
+  );
+}
+ReactDOM.createRoot(document.getElementById("root")).render(<Vista />);
+</script>
+</body>
+</html>
